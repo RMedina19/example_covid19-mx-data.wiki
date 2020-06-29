@@ -1,4 +1,8 @@
-Cualquier persona puede utilizar los datos creados por PADeCI o replicar el proceso de limpieza, ya sea clonando este repositorio en su computadora o descargando archivos específicos. Los datos también se pueden utilizar sin necesidad de descargar, ni clonar el respositorio: basta con utilizar el url que GitHub provee de la base de datos específica que se desea utilizar en formato raw, a continuación se presenta un ejemplo de cómo acceder a los datos usando este método.
+Cualquier persona puede replicar el trabajo de PADeCI, de acuerdo a las necesidades de la persona interesada, es posible acceder a los datos del repositorio de las siguientes maneras: 
+- Clonar el repositorio en la computadora
+- Descargar los archivos de interés
+- Extraer los datos de una base específica directamente desde R con un url de GitHub sin necesidad de descargar archivos, ni el respositorio.
+
 
 #### Ejemplo de uso de los datos (extracción directa del url con R)
 1. Seleccionar la base de interés 
