@@ -4,7 +4,7 @@ Cualquier persona puede replicar el trabajo de PADeCI, de acuerdo a las necesida
 - Extraer los datos de una base específica directamente desde R con un url de GitHub sin necesidad de descargar archivos, ni el respositorio.
 
 
-#### Ejemplo de uso de los datos (extracción directa del url con R)
+### Ejemplo de uso de los datos (extracción directa del url con R)
 1. Seleccionar la base de interés 
 El repositorio incluye numerosas bases de datos (más detalles en la sección de análisis en el apartado de descripción de las carpetas). En este caso utilizaremos la base de casos COVID-19  desagregada a nivel municipal actualizada el 4 de junio de 2020. 
 
