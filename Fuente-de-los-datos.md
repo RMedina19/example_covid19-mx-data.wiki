@@ -1,1 +1,1 @@
-Fuente de los datos
+Los datos del repositorio se obtienen directamente de la página de datos abiertos de la Secretaría de Salud ([SA](https://www.gob.mx/salud/documentos/datos-abiertos-152127)). Los datos generados se contrastan con los publicados en el [tablero de información general](https://coronavirus.gob.mx/datos/) del gobierno federal para asegurar consistencia. 
